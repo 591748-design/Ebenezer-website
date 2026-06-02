@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Full90zz</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+}
+
+/* NAVBAR */
+header {
+    background: white;
+    border-bottom: 2px solid #000;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 80px;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+}
+
+/* HERO */
+.hero {
+    padding: 50px;
+    text-align: center;
+    background: #fff;
+    border-bottom: 2px solid black;
+}
+
+/* CONTACT FORM */
+.contact-section {
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.form-box {
+    background: white;
+    border: 2px solid black;
+    padding: 30px;
+    width: 400px;
+}
+
+.form-box h2 {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.form-box input,
+.form-box textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 2px solid black;
+}
+
+.form-box button {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid black;
+    background: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* SUCCESS MESSAGE */
+#successMessage {
+    display: none;
+    text-align: center;
+}
+
+#successMessage button {
+    margin-top: 15px;
+    padding: 10px;
+    border: 2px solid black;
+    background: none;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 20px;
+    padding: 20px;
+    text-align: center;
+    border-top: 2px solid black;
+    background: #fff;
+}
+
+footer a {
+    display: block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+</style>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <div class="logo">
+        <a href="index.html">
+            <img src="logo.png" alt="Logo">
+        </a>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="shop.html">Shop</a>
+        <a href="#">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="https://www.instagram.com/" target="_blank">Instagram</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Contact Us</h1>
+    <p>Have questions? Reach out to us anytime.</p>
+</section>
+
+<!-- CONTACT FORM -->
+<section class="contact-section">
+    <div class="form-box">
+
+        <!-- FORM -->
+        <div id="formArea">
+            <h2>Send a Message</h2>
+            <form onsubmit="showMessage(event)">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit">Send</button>
+            </form>
+        </div>
+
+        <!-- SUCCESS MESSAGE -->
+        <div id="successMessage">
+            <h2>Message was successfully sent</h2>
+            <button onclick="goBack()">Back</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2026 Football Jersey Store</p>
+    <a href="https://www.instagram.com/" target="_blank">
+        Follow us on Instagram
+    </a>
+</footer>
+
+<!-- SCRIPT -->
+<script>
+function showMessage(event) {
+    event.preventDefault();
+    document.getElementById("formArea").style.display = "none";
+    document.getElementById("successMessage").style.display = "block";
+}
+
+function goBack() {
+    document.getElementById("successMessage").style.display = "none";
+    document.getElementById("formArea").style.display = "block";
+}
+</script>
+
+</body>
+</html>

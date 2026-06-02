@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop - Full90zz</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+}
+
+/* NAVBAR */
+header {
+    background: white;
+    border-bottom: 2px solid #000;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 80px;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+}
+
+/* HERO */
+.hero {
+    padding: 50px;
+    text-align: center;
+    background: #fff;
+    border-bottom: 2px solid black;
+}
+
+/* PRODUCTS GRID */
+.products {
+    padding: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    border: 2px solid black;
+    padding: 15px;
+    text-align: center;
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.product-card h3 {
+    margin: 10px 0;
+}
+
+.price {
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.product-card button {
+    padding: 8px 15px;
+    border: 2px solid black;
+    background: none;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    margin-top: 20px;
+    padding: 20px;
+    text-align: center;
+    border-top: 2px solid black;
+    background: #fff;
+}
+</style>
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <div class="logo">
+        <a href="index.html">
+            <img src="logo.png" alt="Logo">
+        </a>
+    </div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="shop.html">Shop</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <h1>Shop Football Jerseys & Boots</h1>
+    <p>Explore jerseys from all seasons and legendary players</p>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products">
+
+    <!-- ROW 1 -->
+    <div class="product-card">
+        <img src="chelsea kit.png">
+        <h3>Chelsea 2012 </h3>     
+        <p>Champions League winning jersey.</p>
+        <div class="price">$89</div>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+        <img src="wycobe jersey.png">
+        <h3>Wycombe </h3>
+        <p>Power striker iconic kit.</p>
+        <div class="price">$75</div>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+        <img src="barca jersey.png">
+        <h3>Barcelona 2015</h3>
+        <p>Treble-winning season jersey.</p>
+        <div class="price">$95</div>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+        <img src="real madrid.png">
+        <h3>Real Madrid 2017</h3>
+        <p>Back-to-back UCL champions.</p>
+        <div class="price">$100</div>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+        <img src="man utd.png">
+        <h3>Man United 2008</h3>
+        <p>Classic Champions League kit.</p>
+        <div class="price">$90</div>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+        <img src="arsenal kit.png">
+        <h3>Arsenal 2004 Invincibles</h3>
+        <p>Unbeaten legendary season.</p>
+        <div class="price">$110</div>
+        <button>Buy Now</button>
+    </div>
+
+    <!-- ROW 2 -->
+    <div class="product-card">
+        <img src="liverpool.png">
+        <h3>Liverpool 2019</h3>
+        <p>Champions League winners.</p>
+        <div class="price">$95</div>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+        <img src="psg kit.png">
+        <h3>PSG 2020</h3>
+        <p>Modern Paris style kit.</p>
+        <div class="price">$85</div>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+        <img src="juventus.png">
+        <h3>Juventus 2018</h3>
+        <p>Iconic black & white stripes.</p>
+        <div class="price">$88</div>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+        <img src="bayern.png">
+        <h3>Bayern Munich 2020</h3>
+        <p>Treble winning team.</p>
+        <div class="price">$92</div>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+        <img src="milan.png">
+        <h3>AC Milan 2007</h3>
+        <p>European dominance era.</p>
+        <div class="price">$87</div>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+        <img src="inter.png">
+        <h3>Inter Milan 2010</h3>
+        <p>Historic treble season.</p>
+        <div class="price">$93</div>
+        <button>Buy Now</button>
+    </div>
+
+    <!-- ROW 3 -->
+    <div class="product-card">
+        <img src="englnad.png">
+        <h3>England 2006</h3>
+        <p>Classic national team kit.</p>
+        <div class="price">$80</div>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+        <img src="brazil.png">
+        <h3>Brazil 2002</h3>
+        <p>World Cup winning jersey.</p>
+        <div class="price">$105</div>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+        <img src="france.png">
+        <h3>France 2018</h3>
+        <p>World Cup champions.</p>
+        <div class="price">$98</div>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+        <img src="argentina.png">
+        <h3>Argentina 2022</h3>
+        <p>World Cup winning kit.</p>
+        <div class="price">$110</div>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+        <img src="germany.png">
+        <h3>Germany 2014</h3>
+        <p>World Cup champions.</p>
+        <div class="price">$95</div>
+        <button>Buy Now</button>
+    </div>
+
+    <div class="product-card">
+        <img src="spain.png">
+        <h3>Spain 2010</h3>
+        <p>Golden era national team.</p>
+        <div class="price">$90</div>
+        <button>Buy Now</button>
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>&copy; 2026 Football Jersey Store</p>
+</footer>
+
+</body>
+</html>
